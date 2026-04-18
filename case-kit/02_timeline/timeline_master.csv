@@ -1,0 +1,2 @@
+event_id,event_date,event_time_local,event_time_utc,location,category,summary,persons_involved,organizations_involved,evidence_ids,email_refs,audio_refs,photo_refs,status,next_action
+EVT-20260417-001,2026-04-17,09:00,13:00,Harrisonburg VA,Complaint Attempt,Initial complaint entry created,,,,,,,,Open,

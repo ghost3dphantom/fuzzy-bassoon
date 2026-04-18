@@ -1,0 +1,2 @@
+exhibit_id,event_id,exhibit_type,title,date,time,file_path,source_device,hash,status,notes
+EXH-20260417-001,EVT-20260417-001,Document,Case Kit Initialization,2026-04-17,09:00,,,,Active,
