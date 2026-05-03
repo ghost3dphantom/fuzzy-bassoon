@@ -24,3 +24,7 @@ Included templates:
 - Fill recipient/contact placeholders.
 - Attach timeline and exhibit references.
 - Save sent copy in `../sent/` with standard naming format.
+
+## Security Response Set
+
+For abuse-reporting and defensive communications related to suspicious offensive-security promotion content, use `security_response/EMAIL_INDEX.csv` and the templates in `security_response/`.

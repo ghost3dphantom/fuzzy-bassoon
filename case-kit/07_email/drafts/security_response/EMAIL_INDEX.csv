@@ -1,0 +1,9 @@
+email_id,category,file,subject,purpose
+SEC-001,Abuse Report,01_platform_abuse_report.md,Report: Suspected Malware-Evasion Promotion Content,Notify platform/provider of suspicious offensive-security marketing claims
+SEC-002,Legal,02_legal_notice_preserve_records.md,Notice: Preservation Request for Potentially Relevant Records,Request preservation of publication and account records
+SEC-003,Host/Registrar,03_hosting_provider_notice.md,Urgent Review Request: Potentially Harmful Cyber Content,Escalate to host/registrar trust-and-safety teams
+SEC-004,Law Enforcement,04_law_enforcement_intake.md,Information Submission: Publicly Promoted Malware-Evasion Claims,Provide factual incident packet for authorized review
+SEC-005,Internal Security,05_internal_security_alert.md,Internal Alert: Track and Triage Suspicious Offensive Content,Coordinate internal SOC/legal/comms triage
+SEC-006,Community Warning,06_community_safety_advisory.md,Safety Advisory: Avoid Engagement With Malware-Evasion Services,Issue non-technical public safety warning
+SEC-007,Media Inquiry,07_press_response_template.md,Statement Template: Responsible Response to Offensive-Tool Claims,Provide controlled response for public/media inquiries
+SEC-008,Follow-Up,08_case_followup_status_request.md,Follow-Up: Request Status on Prior Abuse Report,Track response timeliness and case identifiers
