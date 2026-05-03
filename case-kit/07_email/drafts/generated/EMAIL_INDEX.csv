@@ -1,0 +1,11 @@
+email_id,category,file,subject,purpose
+EML-001,Complaint,01_initial_complaint_to_deq.md,Formal Complaint Submission: Waterway Pollution Evidence,Open formal complaint with evidence package
+EML-002,Complaint,02_followup_complaint_status.md,Follow-Up Request: Complaint Status and Case Number,Request case number and status
+EML-003,Agency,03_hrrsa_records_request.md,Public Records / Operational Log Request,Request logs and operational records
+EML-004,Agency,04_deq_nonresponse_escalation.md,Escalation: No Response to Submitted Evidence,Escalate response delays
+EML-005,Trespass,05_trespass_ban_documentation_notice.md,Documentation Notice: Trespass-Ban Event Record,Document and preserve trespass-ban communication
+EML-006,Preservation,06_legal_hold_preservation_request.md,Preservation Request for Potentially Relevant Records,Request preservation of records and media
+EML-007,Witness,07_witness_statement_request.md,Request for Written Witness Statement,Collect witness statements
+EML-008,Media,08_photo_audio_exhibit_submission.md,Exhibit Submission: Photos and Audio Alignment to Timeline,Submit aligned media exhibits
+EML-009,Individual,09_individual_action_inaction_notice.md,Notice of Recorded Action/Inaction Timeline Entry,Notify person of logged actions/inactions
+EML-010,Summary,10_monthly_case_digest.md,Monthly Case Digest and Outstanding Actions,Summarize unresolved items and next steps
